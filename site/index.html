@@ -63,8 +63,10 @@ h1{font-family:var(--font-display);font-weight:800;font-size:clamp(34px,5vw,54px
 .stage .f-on,.stage .f-on2{opacity:0}
 .demo.on .stage .f-off{opacity:0}
 .demo.on .stage .f-on{opacity:1}
-.demo.on.tap .stage .f-on{opacity:0;transition:none}
-.demo.on.tap .stage .f-on2{opacity:1;transition:none}
+/* кадры печати меняются мгновенно: при плавной смене оба полупрозрачны и картинка мигает */
+.demo.on .stage .f-on,.demo.on .stage .f-on2{transition:none}
+.demo.on.tap .stage .f-on{opacity:0}
+.demo.on.tap .stage .f-on2{opacity:1}
 .demo-title{font-family:var(--font-display);font-weight:700;font-size:22px;color:var(--cream);margin:6px 0 2px}
 .demo-hint{font-size:14px;color:var(--muted2)}
 
@@ -141,7 +143,7 @@ body.other .only-other{display:block}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
           Скачать для Windows
         </a>
-        <div class="meta">Windows 10 и 11<span class="sep">·</span><span id="size">53 МБ</span><span class="sep">·</span>версия <span id="ver">1.0</span></div>
+        <div class="meta">Windows 10 и 11<span class="sep">·</span><span id="size">53 МБ</span><span class="sep">·</span>версия <span id="ver">1.0</span><span class="sep">·</span><a href="https://github.com/Tenvpn/tenboost" target="_blank" rel="noopener">исходный код</a></div>
       </div>
 
       <div class="only-other">
@@ -208,7 +210,7 @@ body.other .only-other{display:block}
       <div class="card"><b>Всё работает на вашем компьютере</b><p>Трафик не уходит на чужие серверы, как у ВПН: TenBoost меняет только то, как компьютер начинает соединение.</p></div>
       <div class="card"><b>Без аккаунта и ничего не собирает</b><p>Не нужны почта, телефон и регистрация. Программа не отправляет нам никаких данных.</p></div>
       <div class="card"><b>Удаляется как обычная программа</b><p>«Параметры» → «Приложения» → TenBoost → «Удалить». Программа уберёт свою службу и файлы.</p></div>
-      <div class="card"><b>Файл можно проверить</b><p>Контрольная сумма SHA-256 установщика — сверьте её после скачивания.</p>
+      <div class="card"><b>Файл можно проверить</b><p>Исходный код открыт на <a href="https://github.com/Tenvpn/tenboost" target="_blank" rel="noopener">GitHub</a>, там же этот установщик в релизе 1.0.0. Контрольная сумма SHA-256 — сверьте её после скачивания.</p>
         <div class="hash"><code id="sha">53ec9c50b199d8f37d1daf4a6d174235d9f69add28ddacab8f6d85e02ca9c6d2</code><button class="btn" type="button" id="copy-sha">Скопировать</button></div>
       </div>
     </div>
@@ -225,7 +227,7 @@ body.other .only-other{display:block}
 
   <footer>
     <span>TenBoost · команда <a href="https://tenproxy.site/?utm_source=tenboost&amp;utm_medium=site&amp;utm_content=footer">TENVPN</a> · 2026</span>
-    <span>Бесплатно</span>
+    <span><a href="https://github.com/Tenvpn/tenboost" target="_blank" rel="noopener">Исходный код на GitHub</a> · Бесплатно</span>
   </footer>
 </div>
 
